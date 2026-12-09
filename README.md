@@ -19,7 +19,7 @@
 
 ## Contents
 
-[By the numbers](#by-the-numbers) · [Hardware](#hardware) · [How it fits together](#how-it-fits-together) · [What runs on it](#what-runs-on-it) · [A day in the lab](#a-day-in-the-lab) · [Built to look after itself](#built-to-look-after-itself) · [The internet keeps knocking](#the-internet-keeps-knocking) · [Things that broke](#things-that-broke-and-what-they-taught-me) · [What's next](#whats-next)
+[By the numbers](#by-the-numbers) · [Hardware](#hardware) · [How it fits together](#how-it-fits-together) · [What runs on it](#what-runs-on-it) · [Tech stack](#tech-stack) · [A day in the lab](#a-day-in-the-lab) · [Built to look after itself](#built-to-look-after-itself) · [The internet keeps knocking](#the-internet-keeps-knocking) · [Things that broke](#things-that-broke-and-what-they-taught-me) · [What's next](#whats-next)
 
 ## By the numbers
 
@@ -86,6 +86,62 @@ Every service lives in its own small Linux container (LXC), so one can break or 
 | Monitoring | **Uptime Kuma**, **Beszel**, a custom **Homepage** dashboard, my own **ntfy** push server |
 | AI | Local **text-to-speech** on the GPU, and an **AI agent** that helps me run and fix the server from my phone |
 | Offline | **Kiwix**: all of Wikipedia, available even when the internet is down |
+
+## Tech stack
+
+**Platform**
+
+![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-111827?style=flat-square&logo=proxmox&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-111827?style=flat-square&logo=debian&logoColor=white)
+![LXC](https://img.shields.io/badge/LXC-111827?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-111827?style=flat-square&logo=tailscale&logoColor=white)
+![Nginx Proxy Manager](https://img.shields.io/badge/Nginx_Proxy_Manager-111827?style=flat-square&logo=nginxproxymanager&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-111827?style=flat-square&logo=caddy&logoColor=white)
+
+**Media**
+
+![Jellyfin](https://img.shields.io/badge/Jellyfin-111827?style=flat-square&logo=jellyfin&logoColor=white)
+![Radarr](https://img.shields.io/badge/Radarr-111827?style=flat-square&logo=radarr&logoColor=white)
+![Sonarr](https://img.shields.io/badge/Sonarr-111827?style=flat-square&logo=sonarr&logoColor=white)
+![Prowlarr](https://img.shields.io/badge/Prowlarr-111827?style=flat-square)
+![qBittorrent](https://img.shields.io/badge/qBittorrent-111827?style=flat-square&logo=qbittorrent&logoColor=white)
+![Navidrome](https://img.shields.io/badge/Navidrome-111827?style=flat-square)
+
+**Smart home and automation**
+
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-111827?style=flat-square&logo=homeassistant&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=white)
+
+**Files and sync**
+
+![Staaash](https://img.shields.io/badge/Staaash-111827?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=white)
+![Syncthing](https://img.shields.io/badge/Syncthing-111827?style=flat-square&logo=syncthing&logoColor=white)
+
+**Security and identity**
+
+![Vaultwarden](https://img.shields.io/badge/Vaultwarden-111827?style=flat-square&logo=vaultwarden&logoColor=white)
+![Pocket ID](https://img.shields.io/badge/Pocket_ID-111827?style=flat-square)
+![CrowdSec](https://img.shields.io/badge/CrowdSec-111827?style=flat-square)
+![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-111827?style=flat-square&logo=adguard&logoColor=white)
+
+**Monitoring and alerts**
+
+![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-111827?style=flat-square&logo=uptimekuma&logoColor=white)
+![Beszel](https://img.shields.io/badge/Beszel-111827?style=flat-square)
+![Homepage](https://img.shields.io/badge/Homepage-111827?style=flat-square)
+![ntfy](https://img.shields.io/badge/ntfy-111827?style=flat-square&logo=ntfy&logoColor=white)
+
+**AI**
+
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white)
+![Open WebUI](https://img.shields.io/badge/Open_WebUI-111827?style=flat-square)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-111827?style=flat-square)
+
+**Offline**
+
+![Kiwix](https://img.shields.io/badge/Kiwix-111827?style=flat-square&logo=kiwix&logoColor=white)
 
 ## A day in the lab
 

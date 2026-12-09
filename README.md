@@ -28,7 +28,7 @@
 | **~20** | services, each in its own container |
 | **~60 W** | for CPU and GPU together, most of the day |
 | **157 films · 95 series · 3,858 episodes** | in the family's own streaming service |
-| **704 GB** | saved by re-encoding films on the GPU |
+| **~1 TB** | saved by re-encoding films on the GPU |
 | **5.5×** | faster video encoding after moving it from the CPU to the GPU (a film in ~30 min instead of 3–5 h) |
 | **~14 %** | of all DNS lookups in the house are ads or trackers, blocked before they load |
 | **1,300+ per week** | automated attack attempts from the internet, **0** got in |

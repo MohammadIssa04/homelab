@@ -2,14 +2,14 @@
 
 **One quiet box under the desk runs almost everything my family uses: movies, music, files, passwords, the smart home, and the alarms that keep it all alive.**
 
-![Proxmox](https://img.shields.io/badge/Proxmox%20VE%209-111827?style=flat-square&logo=proxmox&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-111827?style=flat-square&logo=debian&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-111827?style=flat-square&logo=homeassistant&logoColor=white)
-![Jellyfin](https://img.shields.io/badge/Jellyfin-111827?style=flat-square&logo=jellyfin&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-111827?style=flat-square&logo=tailscale&logoColor=white)
-![Services](https://img.shields.io/badge/services-~20-111827?style=flat-square)
-![Break-ins](https://img.shields.io/badge/break--ins-0-111827?style=flat-square)
+![Proxmox](https://img.shields.io/badge/Proxmox%20VE%209-18181b?style=flat-square&logo=proxmox&logoColor=d4d4d8)
+![Debian](https://img.shields.io/badge/Debian-18181b?style=flat-square&logo=debian&logoColor=d4d4d8)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=d4d4d8)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18181b?style=flat-square&logo=homeassistant&logoColor=d4d4d8)
+![Jellyfin](https://img.shields.io/badge/Jellyfin-18181b?style=flat-square&logo=jellyfin&logoColor=d4d4d8)
+![Tailscale](https://img.shields.io/badge/Tailscale-18181b?style=flat-square&logo=tailscale&logoColor=d4d4d8)
+![Services](https://img.shields.io/badge/services-~20-18181b?style=flat-square)
+![Break-ins](https://img.shields.io/badge/break--ins-0-18181b?style=flat-square)
 
 <p align="center">
   <img src="images/dashboard-live.gif" width="900" alt="The live dashboard: server stats, service cards and a small mascot keeping watch">
@@ -91,57 +91,57 @@ Every service lives in its own small Linux container (LXC), so one can break or 
 
 **Platform**
 
-![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-111827?style=flat-square&logo=proxmox&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-111827?style=flat-square&logo=debian&logoColor=white)
-![LXC](https://img.shields.io/badge/LXC-111827?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-111827?style=flat-square&logo=tailscale&logoColor=white)
-![Nginx Proxy Manager](https://img.shields.io/badge/Nginx_Proxy_Manager-111827?style=flat-square&logo=nginxproxymanager&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-111827?style=flat-square&logo=caddy&logoColor=white)
+![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-18181b?style=flat-square&logo=proxmox&logoColor=d4d4d8)
+![Debian](https://img.shields.io/badge/Debian-18181b?style=flat-square&logo=debian&logoColor=d4d4d8)
+![LXC](https://img.shields.io/badge/LXC-18181b?style=flat-square&logo=linux&logoColor=d4d4d8)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=d4d4d8)
+![Tailscale](https://img.shields.io/badge/Tailscale-18181b?style=flat-square&logo=tailscale&logoColor=d4d4d8)
+![Nginx Proxy Manager](https://img.shields.io/badge/Nginx_Proxy_Manager-18181b?style=flat-square&logo=nginxproxymanager&logoColor=d4d4d8)
+![Caddy](https://img.shields.io/badge/Caddy-18181b?style=flat-square&logo=caddy&logoColor=d4d4d8)
 
 **Media**
 
-![Jellyfin](https://img.shields.io/badge/Jellyfin-111827?style=flat-square&logo=jellyfin&logoColor=white)
-![Radarr](https://img.shields.io/badge/Radarr-111827?style=flat-square&logo=radarr&logoColor=white)
-![Sonarr](https://img.shields.io/badge/Sonarr-111827?style=flat-square&logo=sonarr&logoColor=white)
-![Prowlarr](https://img.shields.io/badge/Prowlarr-111827?style=flat-square)
-![qBittorrent](https://img.shields.io/badge/qBittorrent-111827?style=flat-square&logo=qbittorrent&logoColor=white)
-![Navidrome](https://img.shields.io/badge/Navidrome-111827?style=flat-square)
+![Jellyfin](https://img.shields.io/badge/Jellyfin-18181b?style=flat-square&logo=jellyfin&logoColor=d4d4d8)
+![Radarr](https://img.shields.io/badge/Radarr-18181b?style=flat-square&logo=radarr&logoColor=d4d4d8)
+![Sonarr](https://img.shields.io/badge/Sonarr-18181b?style=flat-square&logo=sonarr&logoColor=d4d4d8)
+![Prowlarr](https://img.shields.io/badge/Prowlarr-18181b?style=flat-square)
+![qBittorrent](https://img.shields.io/badge/qBittorrent-18181b?style=flat-square&logo=qbittorrent&logoColor=d4d4d8)
+![Navidrome](https://img.shields.io/badge/Navidrome-18181b?style=flat-square)
 
 **Smart home and automation**
 
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-111827?style=flat-square&logo=homeassistant&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-18181b?style=flat-square&logo=homeassistant&logoColor=d4d4d8)
+![n8n](https://img.shields.io/badge/n8n-18181b?style=flat-square&logo=n8n&logoColor=d4d4d8)
 
 **Files and sync**
 
-![Staaash](https://img.shields.io/badge/Staaash-111827?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=white)
-![Syncthing](https://img.shields.io/badge/Syncthing-111827?style=flat-square&logo=syncthing&logoColor=white)
+![Staaash](https://img.shields.io/badge/Staaash-18181b?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=d4d4d8)
+![Syncthing](https://img.shields.io/badge/Syncthing-18181b?style=flat-square&logo=syncthing&logoColor=d4d4d8)
 
 **Security and identity**
 
-![Vaultwarden](https://img.shields.io/badge/Vaultwarden-111827?style=flat-square&logo=vaultwarden&logoColor=white)
-![Pocket ID](https://img.shields.io/badge/Pocket_ID-111827?style=flat-square)
-![CrowdSec](https://img.shields.io/badge/CrowdSec-111827?style=flat-square)
-![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-111827?style=flat-square&logo=adguard&logoColor=white)
+![Vaultwarden](https://img.shields.io/badge/Vaultwarden-18181b?style=flat-square&logo=vaultwarden&logoColor=d4d4d8)
+![Pocket ID](https://img.shields.io/badge/Pocket_ID-18181b?style=flat-square)
+![CrowdSec](https://img.shields.io/badge/CrowdSec-18181b?style=flat-square)
+![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-18181b?style=flat-square&logo=adguard&logoColor=d4d4d8)
 
 **Monitoring and alerts**
 
-![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-111827?style=flat-square&logo=uptimekuma&logoColor=white)
-![Beszel](https://img.shields.io/badge/Beszel-111827?style=flat-square)
-![Homepage](https://img.shields.io/badge/Homepage-111827?style=flat-square)
-![ntfy](https://img.shields.io/badge/ntfy-111827?style=flat-square&logo=ntfy&logoColor=white)
+![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-18181b?style=flat-square&logo=uptimekuma&logoColor=d4d4d8)
+![Beszel](https://img.shields.io/badge/Beszel-18181b?style=flat-square)
+![Homepage](https://img.shields.io/badge/Homepage-18181b?style=flat-square)
+![ntfy](https://img.shields.io/badge/ntfy-18181b?style=flat-square&logo=ntfy&logoColor=d4d4d8)
 
 **AI**
 
-![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white)
-![Open WebUI](https://img.shields.io/badge/Open_WebUI-111827?style=flat-square)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-111827?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-18181b?style=flat-square&logo=ollama&logoColor=d4d4d8)
+![Open WebUI](https://img.shields.io/badge/Open_WebUI-18181b?style=flat-square)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-18181b?style=flat-square)
 
 **Offline**
 
-![Kiwix](https://img.shields.io/badge/Kiwix-111827?style=flat-square&logo=kiwix&logoColor=white)
+![Kiwix](https://img.shields.io/badge/Kiwix-18181b?style=flat-square&logo=kiwix&logoColor=d4d4d8)
 
 ## A day in the lab
 

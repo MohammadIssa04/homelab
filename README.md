@@ -2,14 +2,14 @@
 
 **One quiet box under the desk runs almost everything my family uses: movies, music, files, passwords, the smart home, and the alarms that keep it all alive.**
 
-![Proxmox](https://img.shields.io/badge/Proxmox%20VE%209-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
-![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-![Services](https://img.shields.io/badge/services-~20-2ea44f?style=flat-square)
-![Break-ins](https://img.shields.io/badge/break--ins-0-2ea44f?style=flat-square)
+![Proxmox](https://img.shields.io/badge/Proxmox%20VE%209-111827?style=flat-square&logo=proxmox&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-111827?style=flat-square&logo=debian&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-111827?style=flat-square&logo=homeassistant&logoColor=white)
+![Jellyfin](https://img.shields.io/badge/Jellyfin-111827?style=flat-square&logo=jellyfin&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-111827?style=flat-square&logo=tailscale&logoColor=white)
+![Services](https://img.shields.io/badge/services-~20-111827?style=flat-square)
+![Break-ins](https://img.shields.io/badge/break--ins-0-111827?style=flat-square)
 
 <p align="center">
   <img src="images/dashboard-live.gif" width="900" alt="The live dashboard: server stats, service cards and a small mascot keeping watch">
@@ -33,7 +33,7 @@
 | **~14 %** | of all DNS lookups in the house are ads or trackers, blocked before they load |
 | **1,300+ per week** | automated attack attempts from the internet, **0** got in |
 | **135 GB** | of Wikipedia (English and Swedish) that works even without internet |
-| **36** | uptime checks watching everything around the clock |
+| **40+** | uptime checks watching everything around the clock |
 
 ## Hardware
 
@@ -81,7 +81,7 @@ Every service lives in its own small Linux container (LXC), so one can break or 
 |---|---|
 | Media | **Jellyfin** with GPU transcoding for the whole family, the **\*arr** stack that finds and organises new films and series, automatic trailers, and the server behind my own music app [Issa Music](https://github.com/MohammadIssa04/issa-music) |
 | Smart home | **Home Assistant** (lights, sensors and the TV), **n8n** for automations |
-| Files | **Nextcloud** for the family cloud, **Syncthing** to keep my notes in sync across every computer |
+| Files | **Staaash** for the family cloud, **Syncthing** to keep my notes in sync across every computer |
 | Security | **Vaultwarden** for passwords, **Pocket ID** for passkey sign-in, **CrowdSec**, **AdGuard Home**, and a **honeypot** that alerts if anything on the network starts poking around |
 | Monitoring | **Uptime Kuma**, **Beszel**, a custom **Homepage** dashboard, my own **ntfy** push server |
 | AI | Local **text-to-speech** on the GPU, and an **AI agent** that helps me run and fix the server from my phone |
